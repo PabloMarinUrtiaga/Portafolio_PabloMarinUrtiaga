@@ -189,18 +189,6 @@
     padding:3px 9px;border-radius:4px;
   }
 
-  /* ML/AI */
-  .ml-section{border-top:1px solid var(--border);}
-  .ml-grid{display:grid;grid-template-columns:1fr;gap:16px;}
-  .ml-card{
-    border-left:2px solid var(--teal);
-    padding:14px 20px;
-    background:var(--bg-card);
-    border-radius:0 6px 6px 0;
-  }
-  .ml-card h4{font-family:var(--mono);font-size:14px;color:var(--teal);margin-bottom:6px;}
-  .ml-card p{color:var(--text-dim);font-size:14px;}
-
   /* CONTACT */
   .contact-box{
     background:var(--bg-card);
@@ -306,7 +294,7 @@
       <li><a href="#about">sobre_mi</a></li>
       <li><a href="#stack">stack</a></li>
       <li><a href="#proyectos">proyectos</a></li>
-      <li><a href="#ml">ml_ia</a></li>
+      <li><a href="#backend">ml_ia</a></li>
       <li><a href="#contacto">contacto</a></li>
     </ul>
   </div>
@@ -322,16 +310,16 @@
       <div style="margin-top:6px;color:var(--text-dim);">backend developer — Django · Python · sistemas</div>
     </div>
   </div>
-  <h1>Soy Pablo<span>.</span><br> Construyo backend sólido y soy autodidacta en <span>ML/IA</span><span class="cursor"></span></h1>
-  <p>Estudiante de sistemas y desarrollador freelance. Me especializo en Django y Python para sistemas webs completos, en paralelo estoy sumando una base sólida de matemática y datos para IA y ML.</p>
+  <h1>Soy Pablo<span>.</span><br> Desarrollo backend con <span>Python y Django</span> para negocios reales <span></span><span class="cursor"></span></h1>
+  <p> </p>
   <div class="scroll-cue">↓ ver sobre_mi</div>
 </header>
 <section id="about">
   <h2>sobre_mi</h2>
   <div class="about-grid">
-    <p>Estudiante de sistemas y desarrollador freelance. <strong>Llevo proyectos de punta a punta:</strong> modelado de datos, lógica de negocio, seguridad y despliegue en producción.</p>
-    <p>Mi último proyecto grande fue una <strong>plataforma B2B de e-commerce para un distribuidor mayorista</strong>, donde resolví problemas reales de producción — desde lógica de precios mayoristas hasta auditorías de seguridad y migraciones en el servidor. Me gusta ese tipo de trabajo: sistemas que alguien realmente usa todos los días.</p>
-    <p>En simultáneo, estoy llevando mi formación en estadística hacia el terreno del Machine Learning: hoy <strong>pandas</strong> y <strong>scikit-learn</strong>, con la meta de sumar IA a mi stack.</p>
+    <p><strong>Backend developer y Desarrollador Freelance.</strong> Diseño y llevo sistemas de punta a punta: modelado de datos, lógica de negocio, seguridad y despliegue en producción.</p>
+    <p>Mi último proyecto grande fue una <strong>plataforma B2B de e-commerce para un distribuidor mayorista</strong>, donde resolví problemas reales de producción — desde lógica interna hasta auditorías de seguridad y migraciones en el servidor.</p>
+    <p><em>Me interesan los sistemas que alguien realmente usa todos los días — con datos reales, tráfico real, y errores reales que hay que resolver.</em></p>
   </div>
 </section>
 
@@ -346,33 +334,83 @@
       <img src="https://cdn.simpleicons.org/django/E8A33D" alt="">
       <span>Django</span>
     </button>
+    <button class="stack-tile" data-tech="fastapi">
+      <img src="https://cdn.simpleicons.org/fastapi/E8A33D" alt="">
+      <span>FastAPI</span>
+    </button>
     <button class="stack-tile" data-tech="postgresql">
       <img src="https://cdn.simpleicons.org/postgresql/E8A33D" alt="">
       <span>PostgreSQL</span>
     </button>
-    <button class="stack-tile" data-tech="sql">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="1.6">
-        <ellipse cx="12" cy="5" rx="8" ry="3"/>
-        <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
-        <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
-      </svg>
-      <span>SQL</span>
+    <button class="stack-tile" data-tech="mongodb">
+      <img src="https://cdn.simpleicons.org/mongodb/E8A33D" alt="">
+      <span>MongoDB</span>
     </button>
     <button class="stack-tile" data-tech="git">
-      <img src="https://cdn.simpleicons.org/git/E8A33D" alt="">
-      <span>Git</span>
+      <img src="https://cdn.simpleicons.org/github/E8A33D" alt="">
+      <span>Git / GitHub</span>
+    </button>
+    <button class="stack-tile" data-tech="docker">
+      <img src="https://cdn.simpleicons.org/docker/E8A33D" alt="">
+      <span>Docker</span>
     </button>
     <button class="stack-tile" data-tech="railway">
       <img src="https://cdn.simpleicons.org/railway/E8A33D" alt="">
       <span>Railway</span>
     </button>
+  </div>
+</section>
+
+<section id="otros">
+  <h2>otros_conocimientos</h2>
+  <div class="stack-grid" id="otrosGrid">
+    <button class="stack-tile" data-tech="html">
+      <img src="https://cdn.simpleicons.org/html5/E8A33D" alt="">
+      <span>HTML</span>
+    </button>
+    <button class="stack-tile" data-tech="css">
+      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/css3.svg" style="filter: invert(71%) sepia(85%) saturate(362%) hue-rotate(345deg) brightness(97%) contrast(92%);" alt="CSS">
+      <span>CSS</span>
+    </button>
+    <button class="stack-tile" data-tech="javascript">
+      <img src="https://cdn.simpleicons.org/javascript/E8A33D" alt="">
+      <span>JavaScript (básico)</span>
+    </button>
     <button class="stack-tile" data-tech="pandas">
       <img src="https://cdn.simpleicons.org/pandas/E8A33D" alt="">
       <span>Pandas</span>
     </button>
+    <button class="stack-tile" data-tech="numpy">
+      <img src="https://cdn.simpleicons.org/numpy/E8A33D" alt="">
+      <span>NumPy</span>
+    </button>
     <button class="stack-tile" data-tech="sklearn">
       <img src="https://cdn.simpleicons.org/scikitlearn/E8A33D" alt="">
       <span>scikit-learn</span>
+    </button>
+  </div>
+</section>
+
+<section id="ia">
+  <h2>ia</h2>
+  <div class="stack-grid" id="iaGrid">
+    <button class="stack-tile" data-tech="claude">
+      <img src="https://cdn.simpleicons.org/claude/E8A33D" alt="">
+      <span>Claude</span>
+    </button>
+    <button class="stack-tile" data-tech="chatgpt">
+      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/openai.svg" style="filter: invert(71%) sepia(85%) saturate(362%) hue-rotate(345deg) brightness(97%) contrast(92%);" alt="ChatGPT">
+      <span>ChatGPT</span>
+    </button>
+    <button class="stack-tile" data-tech="gemini">
+      <img src="https://cdn.simpleicons.org/googlegemini/E8A33D" alt="">
+      <span>Gemini</span>
+    </button>
+    <button class="stack-tile" data-tech="antigravity">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="1.6">
+        <path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/>
+      </svg>
+      <span>AntiGravity</span>
     </button>
   </div>
 </section>
@@ -412,24 +450,6 @@
   </p>
 </section>
 
-<section id="ml" class="ml-section">
-  <h2>ml_ia</h2>
-  <div class="ml-grid">
-    <div class="ml-card">
-      <h4>Base matemática</h4>
-      <p>Formación sólida en probabilidad y estadística: teorema central del límite, intervalos de confianza, ley de los grandes números, distribuciones discretas y continuas — los cimientos que sostienen cualquier modelo de ML.</p>
-    </div>
-    <div class="ml-card">
-      <h4>Pensamiento en pipelines</h4>
-      <p>Experiencia diseñando flujos automatizados de datos (automatización con n8n para procesos de contenido), lo que se traduce directo a pensar en pipelines de datos para IA.</p>
-    </div>
-    <div class="ml-card">
-      <h4>En construcción activa</h4>
-      <p>Sumando de forma activa herramientas del stack de ML en Python (pandas, scikit-learn) para pasar de la teoría estadística a modelos aplicados.</p>
-    </div>
-  </div>
-</section>
-
 <section id="contacto">
   <h2>contacto</h2>
   <div class="contact-box">
@@ -464,42 +484,92 @@
     python: {
       name: "Python",
       icon: '<img src="https://cdn.simpleicons.org/python/E8A33D" alt="">',
-      text: "Mi lenguaje principal. Lo uso a diario tanto en el backend con Django como en scripts de automatización y procesamiento de datos."
+      text: "Mi lenguaje principal. Lo uso a diario tanto en el backend con Django y FastAPI como en scripts de automatización y procesamiento de datos."
     },
     django: {
       name: "Django",
       icon: '<img src="https://cdn.simpleicons.org/django/E8A33D" alt="">',
-      text: "El framework con el que construí mis proyectos más grandes."
+      text: "El framework con el que construí mis proyectos más grandes, incluyendo sistemas en producción."
+    },
+    fastapi: {
+      name: "FastAPI",
+      icon: '<img src="https://cdn.simpleicons.org/fastapi/E8A33D" alt="">',
+      text: "Framework que uso para construir APIs livianas y rápidas, con autenticación OAuth2/JWT y documentación automática."
     },
     postgresql: {
       name: "PostgreSQL",
       icon: '<img src="https://cdn.simpleicons.org/postgresql/E8A33D" alt="">',
       text: "Base de datos que uso en producción vía Railway. Diseño de esquemas, migraciones y manejo de datos binarios."
     },
-    sql: {
-      name: "SQL",
-      icon: '<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#E8A33D" stroke-width="1.6"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>',
-      text: "Consultas, diseño de esquemas relacionales y migraciones — la base de cualquier sistema que construyo"
+    mongodb: {
+      name: "MongoDB",
+      icon: '<img src="https://cdn.simpleicons.org/mongodb/E8A33D" alt="">',
+      text: "Base de datos NoSQL que sumé para modelar datos flexibles, como complemento a mi base en bases relacionales."
     },
     git: {
-      name: "Git",
-      icon: '<img src="https://cdn.simpleicons.org/git/E8A33D" alt="">',
+      name: "Git / GitHub",
+      icon: '<img src="https://cdn.simpleicons.org/github/E8A33D" alt="">',
       text: "Control de versiones en todos mis proyectos, incluyendo trabajo colaborativo real: ramas, merges y resolución de conflictos en equipo."
+    },
+    docker: {
+      name: "Docker",
+      icon: '<img src="https://cdn.simpleicons.org/docker/E8A33D" alt="">',
+      text: "Contenerización de aplicaciones para entornos reproducibles y despliegues más consistentes."
     },
     railway: {
       name: "Railway",
       icon: '<img src="https://cdn.simpleicons.org/railway/E8A33D" alt="">',
       text: "Plataforma donde despliego mis proyectos Django en producción: variables de entorno, gunicorn y WhiteNoise."
     },
+    html: {
+      name: "HTML",
+      icon: '<img src="https://cdn.simpleicons.org/html5/E8A33D" alt="">',
+      text: "Maquetado semántico para landing pages y sitios estáticos que entrego a clientes freelance."
+    },
+    css: {
+      name: "CSS",
+      icon: `<svg viewBox="0 0 24 24" width="32" height="32" fill="#E8A33D"><path d="M1.5 0h21l-1.91 21.563L11.97 24 2.42 21.563zm17.09 4.413H5.41l.34 3.82h11.93l-.42 4.757-5.26 1.455-5.24-1.455-.3-3.328H2.43l.56 6.303 8.98 2.49 8.98-2.49z"/></svg>`,
+      text: "Estilos y diseño responsivo para las landing pages y sitios que desarrollo."
+    },
+    javascript: {
+      name: "JavaScript",
+      icon: '<img src="https://cdn.simpleicons.org/javascript/E8A33D" alt="">',
+      text: "Nivel básico: interacciones simples, validaciones de formularios y componentes dinámicos en el frontend."
+    },
     pandas: {
       name: "Pandas",
       icon: '<img src="https://cdn.simpleicons.org/pandas/E8A33D" alt="">',
-      text: "Herramienta que estoy incorporando activamente para análisis y manipulación de datos, como paso hacia proyectos de Machine Learning."
+      text: "Manipulación y análisis de datos en Python."
+    },
+    numpy: {
+      name: "NumPy",
+      icon: '<img src="https://cdn.simpleicons.org/numpy/E8A33D" alt="">',
+      text: "Operaciones numéricas y manejo de arrays como base para análisis de datos."
     },
     sklearn: {
       name: "scikit-learn",
       icon: '<img src="https://cdn.simpleicons.org/scikitlearn/E8A33D" alt="">',
-      text: "Parte de mi stack en crecimiento para pasar de la teoría estadística que ya manejo a modelos de Machine Learning aplicados."
+      text: "Herramientas básicas de modelado que conozco a partir de mi formación en estadística."
+    },
+    claude: {
+      name: "Claude",
+      icon: '<img src="https://cdn.simpleicons.org/claude/E8A33D" alt="">',
+      text: "Asistente de IA que uso como herramienta de trabajo: desde prototipado de código hasta resolución de dudas técnicas."
+    },
+    chatgpt: {
+      name: "ChatGPT",
+      icon: `<svg viewBox="0 0 24 24" width="32" height="32" fill="#E8A33D"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.47 4.47 0 0 1-.5355-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3401 8.5956a4.451 4.451 0 0 1 2.3655-1.9728V12.2a.7665.7665 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.34 8.5956zm16.0993 3.8558L12.6007 9.083l2.02-1.1638a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.3955-.686zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L8.907 9.9297V7.5973a.0757.0757 0 0 1 .0331-.0615l4.8303-2.7913a4.404 4.404 0 0 1 6.6802 4.66z"/></svg>`,
+      text: "Herramienta de IA que uso en el día a día como apoyo para desarrollo y resolución de problemas."
+    },
+    gemini: {
+      name: "Gemini",
+      icon: '<img src="https://cdn.simpleicons.org/googlegemini/E8A33D" alt="">',
+      text: "Herramienta de IA que uso como parte de mi flujo de trabajo diario."
+    },  
+    antigravity: {
+      name: "AntiGravity",
+      icon: '<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#E8A33D" stroke-width="1.6"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>',
+      text: "Entorno con IA integrada que uso para prototipar proyectos de forma más ágil."
     }
   };
 
@@ -509,7 +579,7 @@
   const modalText = document.getElementById('modalText');
   const modalClose = document.getElementById('modalClose');
 
-  document.getElementById('stackGrid').addEventListener('click', (e) => {
+  document.addEventListener('click', (e) => {
     const tile = e.target.closest('.stack-tile');
     if(!tile) return;
     const data = techInfo[tile.dataset.tech];
